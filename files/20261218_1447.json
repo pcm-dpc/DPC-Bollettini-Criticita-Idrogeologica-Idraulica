@@ -1,0 +1,43 @@
+{
+  "type": "first",
+  "date": "2026-12-18T14:06:07.581Z",
+  "name": "Bollettino del 18 dicembre 2026 ore 14:47",
+  "global_legend": "https://raw.githubusercontent.com/pcm-dpc/DPC-Bollettini-Criticita-Idrogeologica-Idraulica/master/files/Legenda_BCR_vert.jpg",
+  "style": "https://raw.githubusercontent.com/pcm-dpc/DPC-Bollettini-Criticita-Idrogeologica-Idraulica/master/files/topojson/20261218_1447_style.json",
+  "today": {
+    "topo_json": "https://raw.githubusercontent.com/pcm-dpc/DPC-Bollettini-Criticita-Idrogeologica-Idraulica/master/files/topojson/20261218_1447_today.json",
+    "html_descrition": "<p>Per la giornata di oggi,  venerdì 18 dicembre 2026:<br/><b>ORDINARIA CRITICITA' PER RISCHIO IDRAULICO / ALLERTA GIALLA:</b><br /><b>Sardegna</b>: Bacini Montevecchio - Pischilappiu, Logudoro, Bacino del Tirso<br /><b>ORDINARIA CRITICITA' PER RISCHIO TEMPORALI / ALLERTA GIALLA:</b><br /><b>Umbria</b>: Medio Tevere, Chiascio - Topino, Alto Tevere, Trasimeno - Nestore, Nera - Corno, Chiani - Paglia<br /><b>ORDINARIA CRITICITA' PER RISCHIO IDROGEOLOGICO / ALLERTA GIALLA:</b><br /><b>Abruzzo</b>: Marsica, Bacino dell'Aterno<br /><b>Emilia Romagna</b>: Montagna emiliana centrale, Alta collina piacentino-parmense, Montagna bolognese<br /><b>Lazio</b>: Bacino Medio Tevere, Bacino del Liri, Bacini Costieri Sud, Aniene, Bacini di Roma, Appennino di Rieti, Bacini Costieri Nord<br /><b>Molise</b>: Frentani - Sannio - Matese, Alto Volturno - Medio Sangro<br /><b>Sardegna</b>: Bacini Montevecchio - Pischilappiu, Logudoro, Bacino del Tirso<br /><b>Toscana</b>: Bisenzio e Ombrone Pt, Serchio-Garfagnana-Lima, Serchio-Costa, Lunigiana, Reno, Serchio-Lucca, Versilia<br /> </p>",
+    "attachment": [
+      {
+        "pdf": "https://raw.githubusercontent.com/pcm-dpc/DPC-Bollettini-Criticita-Idrogeologica-Idraulica/master/files/pdf/20261218_1447.zip"
+      },
+      {
+        "xml": "https://raw.githubusercontent.com/pcm-dpc/DPC-Bollettini-Criticita-Idrogeologica-Idraulica/master/files/xml/20261218_1447.zip"
+      },
+      {
+        "shp": "https://raw.githubusercontent.com/pcm-dpc/DPC-Bollettini-Criticita-Idrogeologica-Idraulica/master/files/shp/20261218_1447_shp.zip"
+      },
+      {
+        "all": "https://raw.githubusercontent.com/pcm-dpc/DPC-Bollettini-Criticita-Idrogeologica-Idraulica/master/files/all/20261218_1447_all.zip"
+      }
+    ]
+  },
+  "tomorrow": {
+    "topo_json": "https://raw.githubusercontent.com/pcm-dpc/DPC-Bollettini-Criticita-Idrogeologica-Idraulica/master/files/topojson/20261218_1447_tomorrow.json",
+    "html_descrition": "<p>Per la giornata di domani,  sabato 19 dicembre 2026:<br/><b>ORDINARIA CRITICITA' PER RISCHIO IDRAULICO / ALLERTA GIALLA:</b><br /><b>Emilia Romagna</b>: Montagna emiliana centrale, Collina emiliana centrale, Pianura reggiana di Po, Pianura reggiana, Pianura modenese, Collina bolognese, Montagna bolognese<br /><b>Lazio</b>: Bacino del Liri, Bacini Costieri Sud, Aniene<br /><b>Molise</b>: Frentani - Sannio - Matese, Alto Volturno - Medio Sangro<br /><b>Sardegna</b>: Bacini Montevecchio - Pischilappiu, Logudoro, Bacino del Tirso<br /><b>ORDINARIA CRITICITA' PER RISCHIO TEMPORALI / ALLERTA GIALLA:</b><br /><b>Abruzzo</b>: Marsica, Bacino Alto del Sangro, Bacino dell'Aterno<br /><b>Molise</b>: Frentani - Sannio - Matese, Alto Volturno - Medio Sangro<br /><b>Umbria</b>: Medio Tevere, Chiascio - Topino, Alto Tevere, Trasimeno - Nestore, Nera - Corno, Chiani - Paglia<br /><b>ORDINARIA CRITICITA' PER RISCHIO IDROGEOLOGICO / ALLERTA GIALLA:</b><br /><b>Abruzzo</b>: Marsica, Bacino Alto del Sangro, Bacino dell'Aterno<br /><b>Campania</b>: Alta Irpinia e Sannio, Piana campana, Napoli, Isole e Area vesuviana, Alto Volturno e Matese, Penisola sorrentino-amalfitana, Monti di Sarno e Monti Picentini, Tusciano e Alto Sele<br /><b>Emilia Romagna</b>: Montagna piacentino-parmense, Montagna emiliana centrale, Alta collina piacentino-parmense, Montagna bolognese<br /><b>Lazio</b>: Bacino Medio Tevere, Bacino del Liri, Bacini Costieri Sud, Aniene, Bacini di Roma, Appennino di Rieti, Bacini Costieri Nord<br /><b>Liguria</b>: Bacini Liguri Marittimi di Levante, Bacini Liguri Padani di Levante<br /><b>Molise</b>: Frentani - Sannio - Matese, Alto Volturno - Medio Sangro<br /><b>Sardegna</b>: Bacini Montevecchio - Pischilappiu, Logudoro, Bacino del Tirso<br /><b>Toscana</b>: Bisenzio e Ombrone Pt, Serchio-Garfagnana-Lima, Serchio-Costa, Lunigiana, Reno, Serchio-Lucca, Versilia<br /><b>Umbria</b>: Medio Tevere, Chiascio - Topino, Alto Tevere, Trasimeno - Nestore, Nera - Corno, Chiani - Paglia<br /> </p>",
+    "attachment": [
+      {
+        "pdf": "https://raw.githubusercontent.com/pcm-dpc/DPC-Bollettini-Criticita-Idrogeologica-Idraulica/master/files/pdf/20261218_1447.zip"
+      },
+      {
+        "xml": "https://raw.githubusercontent.com/pcm-dpc/DPC-Bollettini-Criticita-Idrogeologica-Idraulica/master/files/xml/20261218_1447.zip"
+      },
+      {
+        "shp": "https://raw.githubusercontent.com/pcm-dpc/DPC-Bollettini-Criticita-Idrogeologica-Idraulica/master/files/shp/20261218_1447_shp.zip"
+      },
+      {
+        "all": "https://raw.githubusercontent.com/pcm-dpc/DPC-Bollettini-Criticita-Idrogeologica-Idraulica/master/files/all/20261218_1447_all.zip"
+      }
+    ]
+  }
+}
